@@ -1,0 +1,4 @@
+interface:
+  display_name: "Картинки для Telegram"
+  short_description: "Подготовить фото или мем к посту без боковых полос"
+  default_prompt: "Подгони визуал под тг."
